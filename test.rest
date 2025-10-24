@@ -1,0 +1,28 @@
+### test get /website
+
+GET http://localhost:8000
+
+### test get /dashboard website
+
+GET http://localhost:8000/dashboard
+
+###data endpoint
+
+GET http://localhost:8000/api/data
+
+### adding a user 
+POST http://localhost:8000/api/data
+Content-Type: application/json
+
+{
+    "name": "luffy"
+}
+###adding another user
+POST http://localhost:8000/api/data
+Content-Type: application/json
+
+{
+    "name": "zoro"
+}
+###delete a user
+DELETE http://localhost:8000/api/data
